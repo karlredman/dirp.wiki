@@ -24,11 +24,11 @@ Basically this is up to the user to implement.
 I use `git` as a personal preference for synchronizing my `dirlists` directory from a centralized, bare, repository. This way all systems are performing 'pull' requests to synchronize rather than push -and I have a history for backups and such. You can easily substitute `rsync` or `scp` for git here.
 
 * Things to keep in mind about my various systems:
-	* directory structues are very similar.
+	* directory structures are very similar.
 	* my ssh public keys are distributed between systems on a trusted network (obviously no password).
-	* my backup system is plugged into my constitent directory structures.
-	* my repository update scripts are plugged into my constitent directory structures.
-	* I use the same update scripts and dot files (under Linked_files) on all/most sytems.
+	* my backup system is plugged into my consistent directory structures.
+	* my repository update scripts are plugged into my consistent directory structures.
+	* I use the same update scripts and dot files (under Linked_files) on all/most systems.
 	* My working repos very rarely have changes (other than `dirlists` content).
 
 #### TL;DR:
