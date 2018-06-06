@@ -89,10 +89,7 @@ Current project: dirp
  2  ~/Projects/github/dirp.wiki
 
 karl@scyld:~/.config/xfce4/xfconf/xfce-perchannel-xml
-$ d
-Current project: dirp
- 1  ~/Projects/github/dirp
- 2  ~/Projects/github/dirp.wiki
+$ 1         # change directory to index item 1
 
 karl@scyld:~/Projects/github/dirp
 $
