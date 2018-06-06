@@ -46,28 +46,28 @@ I use `git` as a personal preference for synchronizing my `dirlists` directory f
 ```
 /home/karl
 ├── .bash_profile
-├── .bashrc 											# sources ~/.my_bashrc
+├── .bashrc                                             # sources ~/.my_bashrc
 ├── .my_bashrc -> Repositories/Linked_Files/my_bashrc
 ├── .profile
 ├── .ssh
 ├── dirlists -> Repositories/Linked_Files/dirlists
 ├── Documents
-│   ├── Persistent_Data 								# my backup directory
-│   │   └── Repositories.bare 							# my bare repos
-│   │       ├── Linked_Files.git						# where I keep my dot files
+│   ├── Persistent_Data                                 # my backup directory
+│   │   └── Repositories.bare                           # my bare repos
+│   │       ├── Linked_Files.git                        # where I keep my dot files
 │   │       │   ├── dirlists
 │   │       │   └── my_bashrc
 │   │       │
-│   │       └── mbin.git								# where I keep my scripts
-│   │           └── update_repos.sh						# my automated repo update script
-│   ├── Repositories 									# my working reops
+│   │       └── mbin.git                                # where I keep my scripts
+│   │           └── update_repos.sh                     # my automated repo update script
+│   ├── Repositories                                    # my working reops
 │   │   ├── Linked_Files
 │   │   │   ├── dirlists
-│   │   │   └── my_bashrc								# sources $HOME/Projects/github/dirp/dirp.bash
+│   │   │   └── my_bashrc                               # sources $HOME/Projects/github/dirp/dirp.bash
 │   │   └── mbin
 │   │       └── update_repos.sh
-├── mbin -> Repositories/mbin 							# linked for convenience and set in my $PATH
-├── Projects											# working project directories
+├── mbin -> Repositories/mbin                           # linked for convenience and set in my $PATH
+├── Projects                                            # working project directories
 │   └── github
 │       ├── dirp
 │       │   ├── CONTRIBUTING.md
@@ -79,7 +79,7 @@ I use `git` as a personal preference for synchronizing my `dirlists` directory f
 │           ├── Feature_Examples.md
 │           ├── Home.md
 │           └── _Sidebar.md
-└── Repositories -> Documents/Repositories 				# linked for convenience
+└── Repositories -> Documents/Repositories              # linked for convenience
 ```
 
 * dirp is installed and running on both systems
